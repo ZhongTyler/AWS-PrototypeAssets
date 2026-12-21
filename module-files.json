@@ -5,9 +5,9 @@
     ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
     ".module/module_manager.py": "bfa0d8c7ea6efda126b7a8c656409875994b4bd1256e6d90f5d75652a9aca2b0",
     "AGENTS.md": "0d4f010b803f2104fbbbd5c502791709d1c98002c37d4b0b5efef5450022d9d6",
-    "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-    "README.en.md": "a0a127fc18429bde0a1a7a496ae43da8cbfeff312636bb93744e55c202de882c",
-    "README.md": "1624a9e679a536b92a6a0ff10fe0cad53c6c2ae16fc89a8470ee361bf28b5ea2",
+    "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+    "README.en.md": "8bf3a4439b13c8a2ea566c0561b9540285f16c186d916f5aef3fcadf7e625019",
+    "README.md": "44bbed647215eb5eecf8beca055b9aab5bc1dc79f4d25cd1b16ef416f3012470",
     "_release.json": "1173d2631324c894c0550e0c97de4cfdc2ed28cd497cda6c4a7717f01e7446d7",
     "catalog/assets.json": "276bcc674b229f407645c1449def630cdfdbb5b2ff954d1fe89d00ad1cf63441",
     "catalog/formal-assets.json": "e97b8e1bd488b4baff92adb482455a0ffbc14fb2b3e7ffe3e92fa0df2d9f3db4",
@@ -156,7 +156,7 @@
     "licenses/noto-sans-cjk-sc-regular-f8d15753-receipt.json": "5b11b594a637aa5f7d0d689c6bef3f5b0861db928fee4ef2697a51439b7906c8",
     "licenses/oga-submarine-sidescroller-page-evidence.json": "20e6484bda774820edffea5a51f5f03e6160ed30ae3d7a649cbfa1b96286acd6",
     "licenses/oga-submarine-sidescroller-receipt.json": "2f4db386fbdba300197436d6a7741a6f09e8d433bc26ea820f1ab222d755d815",
-    "module.json": "97f64dd724a9ace4998122079221e94b345d8f9e7916b650b6d81753aa76e6f9",
+    "module.json": "d210905ae876c64a0d86f472d65866e6d1e7de90875d4331da86f3cab9138da7",
     "packs/attribution/presentation-foundations/noto-sans-cjk-sc-regular.otf": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
     "packs/cc0/audio-refresh/digital-audio-laser5.ogg": "8d7b30b35112bedf4dd6f03796a5f33af85414b02947187e4063819fd80cf3e2",
     "packs/cc0/audio-refresh/digital-audio-lowDown.ogg": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d",
@@ -288,5 +288,5 @@
   },
   "id": "prototype-assets",
   "schema_version": 1,
-  "version": "2.0.0"
+  "version": "2.0.1"
 }
